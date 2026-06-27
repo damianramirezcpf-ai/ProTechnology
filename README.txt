@@ -1,0 +1,3 @@
+No money 
+=
+No party
